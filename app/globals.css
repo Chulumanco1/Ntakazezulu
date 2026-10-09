@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #f3eee4;
+  --bg-card: #fffaf3;
+  --ink: #1c1712;
+  --muted: #6a5f53;
+  --line: #e2d6c4;
+  --brick: #9d1c1c;
+  --brick-dark: #751414;
+  --accent: #c9a227;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-card: var(--bg-card);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-brick: var(--brick);
+  --color-brick-dark: var(--brick-dark);
+  --color-accent: var(--accent);
+  --font-sans: var(--font-inter);
+  --font-display: var(--font-source-serif);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-inter), system-ui, sans-serif;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-source-serif), Georgia, serif;
+  letter-spacing: -0.02em;
+}
+
+a {
+  color: inherit;
+}
+
+::selection {
+  background: #ead2a8;
+}
+
+.site-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.site-shell > main {
+  flex: 1;
+}
+
+.hero-grid {
+  background-image:
+    linear-gradient(to right, rgba(28, 23, 18, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(28, 23, 18, 0.05) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
